@@ -2,7 +2,6 @@
 const $=id=>document.getElementById(id);
 let client=null, session=null;
 const url=window.DRAMAPLAY_SUPABASE_URL, key=window.DRAMAPLAY_SUPABASE_ANON_KEY;
-function msg(id,text){$(id).textContent=text}
 function connected(){return !!url && url.startsWith("https://") && !!key && key.length>20}
 function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function setSession(s){session=s;const signed=!!s;
